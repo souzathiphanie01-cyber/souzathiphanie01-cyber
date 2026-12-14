@@ -1,16 +1,17 @@
  <div align="center">
 
-# Thiphanie Lopes
+<img src="./Tecnologia%2C%20Dados%20e%20Automa%C3%A7%C3%A3o.png" alt="Thiphanie Lopes - Tecnologia e Dados" width="100%">
 
-**Tecnologia | Desenvolvimento | Análise de Dados**
+<br>
 
-![ADS](https://img.shields.io/badge/Análise_e_Desenvolvimento_de_Sistemas-4B3428?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B3428?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiphanie-lopes-123b14208/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-A47755?style=for-the-badge&logo=googlechrome&logoColor=white)](https://souzathiphanie01-cyber.github.io/Portfolio/)
 
 </div>
 
 ---
 
-## Sobre mim
+## 👩🏻‍💻 Sobre mim
 
 Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com experiência profissional nas áreas comercial e administrativa.
 
@@ -18,12 +19,16 @@ Atualmente, estou direcionando minha carreira para tecnologia, buscando conectar
 
 Tenho interesse em transformar informações em soluções, automatizar processos e desenvolver projetos que gerem valor.
 
-## Formação acadêmica
+---
+
+## 🎓 Formação acadêmica
 
 - Análise e Desenvolvimento de Sistemas — UNINTER
 - Inglês em desenvolvimento — nível A2
 
-## Tecnologias em aprendizado
+---
+
+## 💻 Tecnologias em aprendizado
 
 ![HTML5](https://img.shields.io/badge/HTML5-4B3428?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-A47755?style=for-the-badge&logo=css&logoColor=white)
@@ -33,7 +38,9 @@ Tenho interesse em transformar informações em soluções, automatizar processo
 ![Git](https://img.shields.io/badge/Git-A47755?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-4B3428?style=for-the-badge&logo=github&logoColor=white)
 
-## Áreas de interesse
+---
+
+## 🎯 Áreas de interesse
 
 - Análise de Dados
 - Desenvolvimento de Software
@@ -41,17 +48,27 @@ Tenho interesse em transformar informações em soluções, automatizar processo
 - Banco de Dados
 - Inteligência Artificial
 
-## Projetos
+---
+
+## 📂 Projetos
 
 ### Portfólio profissional
 
 Projeto desenvolvido com HTML e CSS, aplicando conceitos de responsividade, organização de conteúdo e identidade visual.
 
+[![Acessar projeto](https://img.shields.io/badge/Acessar_projeto-A47755?style=for-the-badge&logo=googlechrome&logoColor=white)](https://souzathiphanie01-cyber.github.io/Portfolio/)
+
+---
+
+## 🔗 Conecte-se comigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B3428?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiphanie-lopes-123b14208/)
+[![Portfólio](https://img.shields.io/badge/Portfólio-A47755?style=for-the-badge&logo=googlechrome&logoColor=white)](https://souzathiphanie01-cyber.github.io/Portfolio/)
+
 ---
 
 <div align="center">
 
-Em constante aprendizado e aberta a novas oportunidades na área de tecnologia.
+*Em constante aprendizado e aberta a novas oportunidades na área de tecnologia.*
 
 </div>
-
