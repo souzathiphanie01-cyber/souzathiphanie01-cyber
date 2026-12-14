@@ -1,16 +1,57 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**souzathiphanie01-cyber/souzathiphanie01-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Thiphanie Lopes
 
-Here are some ideas to get you started:
+**Tecnologia | Desenvolvimento | Análise de Dados**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![ADS](https://img.shields.io/badge/Análise_e_Desenvolvimento_de_Sistemas-4B3428?style=for-the-badge)
+
+</div>
+
+---
+
+## Sobre mim
+
+Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com experiência profissional nas áreas comercial e administrativa.
+
+Atualmente, estou direcionando minha carreira para tecnologia, buscando conectar minha experiência profissional aos conhecimentos em programação, desenvolvimento web e análise de dados.
+
+Tenho interesse em transformar informações em soluções, automatizar processos e desenvolver projetos que gerem valor.
+
+## Formação acadêmica
+
+- Análise e Desenvolvimento de Sistemas — UNINTER
+- Inglês em desenvolvimento — nível A2
+
+## Tecnologias em aprendizado
+
+![HTML5](https://img.shields.io/badge/HTML5-4B3428?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-A47755?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-4B3428?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-A47755?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4B3428?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-A47755?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-4B3428?style=for-the-badge&logo=github&logoColor=white)
+
+## Áreas de interesse
+
+- Análise de Dados
+- Desenvolvimento de Software
+- Automação de Processos
+- Banco de Dados
+- Inteligência Artificial
+
+## Projetos
+
+### Portfólio profissional
+
+Projeto desenvolvido com HTML e CSS, aplicando conceitos de responsividade, organização de conteúdo e identidade visual.
+
+---
+
+<div align="center">
+
+Em constante aprendizado e aberta a novas oportunidades na área de tecnologia.
+
+</div>
+
