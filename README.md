@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./Tecnologia%2C%20Dados%20e%20Automa%C3%A7%C3%A3o.png" alt="Thiphanie Lopes - Tecnologia e Dados" width="100%">
+<img src="./Tecnologia%2C%20Dados%20e%20Automa%C3%A7%C3%A3o.png" alt="Thiphanie Lopes" width="100%">
 
 <br>
 
